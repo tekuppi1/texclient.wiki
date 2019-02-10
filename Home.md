@@ -1,1 +1,1 @@
-Welcome to the texclient wiki!
+Welcome to the texclient wiki
